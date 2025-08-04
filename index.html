@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmic Unicorn Galaxy</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+    <script src="cosmic.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600&family=JetBrains+Mono:wght@400;700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="particles-js" class="particle-container"></div>
+    <div class="solar-system">
+        <div class="sun"></div>
+        <div class="orbit">
+            <div class="planet mercury"></div>
+        </div>
+        <div class="orbit">
+            <div class="planet venus"></div>
+        </div>
+        <div class="orbit">
+            <div class="planet earth"></div>
+        </div>
+        <div class="orbit">
+            <div class="planet mars"></div>
+        </div>
+    </div>
+    <nav class="navbar">
+        <div class="logo">✨ Cosmic Unicorn</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li class="theme-toggle">
+                <input type="checkbox" id="theme-switch" class="theme-switch">
+                <label for="theme-switch" class="switch-label">
+                    <span class="sun">☀️</span>
+                    <span class="moon">🌙</span>
+                </label>
+            </li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="cosmic-dust"></div>
+        <div class="stars"></div>
+        <h1>Welcome to the<br>Magical Galaxy</h1>
+        <div class="unicorn-silhouette"></div>
+    </section>
+
+    <section class="content" id="about">
+        <div class="cosmic-card about-card">
+            <div class="about-grid">
+                <div class="about-profile">
+                    <div class="profile-frame">
+                        <img id="profile-preview" class="profile-img" src="me.jpg" alt="Profile">
+                    </div>
+                    <div class="profile-glow"></div>
+                </div>
+                <div class="about-content">
+                    <h2 class="about-title">About Me</h2>
+                    <div class="about-tags">
+                        <span class="tag">AI Enthusiast</span>
+                        <span class="tag">Cybersecurity</span>
+                        <span class="tag">Developer</span>
+                        <span class="tag">IEEE Member</span>
+                        <span class="tag">Web Developer</span>
+                    </div>
+                    <p class="about-text">
+                        Hello! I'm <span class="highlight">Sridevi Srinivasan</span>, a passionate CSBS student exploring the fascinating realms of technology. 
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <span class="highlight-icon">🎯</span>
+                            <p>Focused on AI & Cybersecurity innovation</p>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-icon">🏆</span>
+                            <p>Active hackathon participant & problem solver</p>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-icon">🌱</span>
+                            <p>Advocate for ethical AI & sustainable tech</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content" id="education">
+        <h2 class="section-title">Educational Journey</h2>
+        <div class="education-grid">
+            <div class="cosmic-card education-card">
+                <div class="education-header">
+                    <div class="education-icon">🎓</div>
+                    <div class="education-main">
+                        <h3>B.Tech in Computer Science and Business Systems</h3>
+                        <div class="college-name">
+                            <span class="icon">🏛️</span>
+                            Panimalar Engineering College
+                        </div>
+                        <div class="year-badge">2023 - 2027</div>
+                    </div>
+                </div>
+                
+                <div class="education-content">
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-icon">📊</div>
+                            <div class="stat-info">
+                                <span class="stat-label">CGPA</span>
+                                <span class="stat-value">9.46/10</span>
+                            </div>
+                        </div>
+                       
+
+                    <div class="highlights-section">
+                        <h4>Key Highlights</h4>
+                        <ul class="highlights-list">
+                            <li>
+                                <span class="highlight-icon">⭐</span>
+                                <span>Active IEEE Student Member</span>
+                            </li>
+                            <li>
+                               
+                        </ul>
+                    </div>
+
+                    <div class="courses-section">
+                        <h4>Notable Courses</h4>
+                        <div class="course-tags">
+                            <span>Machine Learning</span>
+                            <span>Data Structures</span>
+                            <span>Web Development</span>
+                            <span>Business Analytics</span>
+                            <span>Cloud Computing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content" id="skills">
+        <h2>Tech Powers</h2>
+        <div class="skills-grid">
+            <div class="cosmic-card skill-card">
+                <div class="tech-container">
+                    <div class="tech-icon html-css">
+                        <div class="code-lines">
+                            <span>&lt;style&gt;</span>
+                            <span>.cosmic {}</span>
+                            <span>&lt;/style&gt;</span>
+                        </div>
+                    </div>
+                </div>
+                <h3>HTML/CSS</h3>
+                <div class="skill-level">Code Architect</div>
+            </div>
+            
+            <div class="cosmic-card skill-card">
+                <div class="tech-container">
+                    <div class="tech-icon javascript">
+                        <div class="js-orbit">
+                            <div class="js-dot"></div>
+                            <div class="js-core">JS</div>
+                        </div>
+                    </div>
+                </div>
+                <h3>JavaScript</h3>
+                <div class="skill-level">Function Weaver</div>
+            </div>
+            
+            <div class="cosmic-card skill-card python">
+                <div class="tech-container">
+                    <div class="tech-icon">
+                        <div class="python-animation">
+                            <div class="snake"></div>
+                            <div class="python-particles">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <h3>Python</h3>
+                <div class="skill-level">AI & Automation Wizard</div>
+                <div class="python-badges">
+                    <span class="badge">ML/AI</span>
+                    <span class="badge">Data Science</span>
+                    <span class="badge">Automation</span>
+                </div>
+            </div>
+            
+            <div class="cosmic-card skill-card">
+                <div class="tech-container">
+                    <div class="tech-icon c-lang">
+                        <div class="c-animation">
+                            <div class="c-logo">C</div>
+                            <div class="c-orbit">
+                                <span class="bit">0</span>
+                                <span class="bit">1</span>
+                                <span class="pointer">&rarr;</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <h3>C Language</h3>
+                <div class="skill-level">Memory Master</div>
+                <div class="c-badges">
+                    <span class="badge">System Programming</span>
+                    <span class="badge">Algorithms</span>
+                    <span class="badge">Low Level</span>
+                </div>
+            </div>
+
+            <div class="cosmic-card skill-card">
+                <div class="tech-container">
+                    <div class="tech-icon cpp">
+                        <div class="cpp-animation">
+                            <div class="cpp-logo">
+                                <span class="plus-one">+</span>
+                                <span class="plus-two">+</span>
+                            </div>
+                            <div class="cpp-objects">
+                                <div class="object obj1">{ }</div>
+                                <div class="object obj2">&lt;&gt;</div>
+                                <div class="object obj3">::</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <h3>C++</h3>
+                <div class="skill-level">OOP Virtuoso</div>
+                <div class="cpp-badges">
+                    <span class="badge">DSA</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content" id="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+        <div class="cosmic-card project-card">
+            <div class="project-header">
+                <div class="project-icon">⚡</div>
+                <h3>Joules to Watts: The Current Generation</h3>
+            </div>
+            <div class="project-content">
+                <div class="project-tags">
+                    <span class="tech-tag">Renewable Energy</span>
+                    <span class="tech-tag">Pyrolysis</span>
+                    <span class="tech-tag">Sustainability</span>
+                </div>
+                <div class="project-description">
+                    <p>An innovative solution that converts plastic waste into electricity through:</p>
+                    <ul class="project-features">
+                        <li>
+                            <span class="feature-icon">🔄</span>
+                            <span>Plastic to syngas conversion via pyrolysis</span>
+                        </li>
+                        <li>
+                            <span class="feature-icon">⚡</span>
+                            <span>Thermoelectric power generation</span>
+                        </li>
+                        <li>
+                            <span class="feature-icon">♻️</span>
+                            <span>Eco-friendly waste management</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="project-metrics">
+                    <div class="metric">
+                        <span class="metric-value">85%</span>
+                        <span class="metric-label">Efficiency</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-value">2x</span>
+                        <span class="metric-label">Cost Effective</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-value">-60%</span>
+                        <span class="metric-label">Carbon Footprint</span>
+                    </div>
+                </div>
+                <div class="project-links">
+                    <a href="#" class="cosmic-btn">
+                        <span class="btn-icon">🔗</span>
+                        <span>Live Demo</span>
+                    </a>
+                    <a href="#" class="cosmic-btn">
+                        <span class="btn-icon">📄</span>
+                        <span>Documentation</span>
+                    </a>
+                    <a href="#" class="cosmic-btn">
+                        <span class="btn-icon">💻</span>
+                        <span>Source Code</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="content" id="certificates">
+    <h2>Achievements</h2>
+    <div class="certificates-grid">
+        <div class="cosmic-card certificate-card">
+            <div class="cert-icon">🛡️</div>
+            <h3>Cyber Security Analyst</h3>
+            <div class="cert-issuer">
+                
+                <p class="issuer-name">Forage Job Simulation</p>
+            </div>
+            <div class="cert-skills">
+                <span class="skill-tag">Security Analysis</span>
+                <span class="skill-tag">Threat Detection</span>
+                <span class="skill-tag">Risk Assessment</span>
+            </div>
+            <span class="cert-date">2024</span>
+        </div>
+
+        <div class="cosmic-card certificate-card">
+            <div class="cert-icon">🤖</div>
+            <h3>OpenAI GPT-3 for Developers</h3>
+            <div class="cert-issuer">
+
+                <p class="issuer-name">Infosys Springboard</p>
+            </div>
+            <div class="cert-skills">
+                <span class="skill-tag">AI Integration</span>
+                <span class="skill-tag">NLP</span>
+                <span class="skill-tag">API Design</span>
+            </div>
+            <span class="cert-date">2024</span>
+        </div>
+
+        <div class="cosmic-card certificate-card">
+            <div class="cert-icon">💻</div>
+            <h3>Software Engineering</h3>
+            <div class="cert-issuer">
+
+                <p class="issuer-name">Forage Job Simulation</p>
+            </div>
+            <div class="cert-skills">
+                <span class="skill-tag">Development</span>
+                <span class="skill-tag">Problem Solving</span>
+                <span class="skill-tag">Best Practices</span>
+            </div>
+            <span class="cert-date">2024</span>
+        </div>
+
+        <div class="cosmic-card certificate-card">
+            <div class="cert-icon">📊</div>
+            <h3>Introduction to Data Science</h3>
+            <div class="cert-issuer">
+
+                <p class="issuer-name">Infosys Springboard</p>
+            </div>
+            <div class="cert-skills">
+                <span class="skill-tag">Analytics</span>
+                <span class="skill-tag">Data Modeling</span>
+                <span class="skill-tag">Statistics</span>
+            </div>
+            <span class="cert-date">2024</span>
+        </div>
+
+        <div class="cosmic-card certificate-card">
+            <div class="cert-icon">📚</div>
+            <h3>Master Data Course</h3>
+            <div class="cert-issuer">
+                
+                <p class="issuer-name">TCS iON</p>
+            </div>
+            <div class="cert-skills">
+                <span class="skill-tag">Data Management</span>
+                <span class="skill-tag">Analysis</span>
+                <span class="skill-tag">Big Data</span>
+            </div>
+            <span class="cert-date">2024</span>
+        </div>
+    </div>
+</section>
+
+    <section class="content" id="contact">
+        <h2>Contact</h2>
+        <div class="contact-container">
+            <div class="cosmic-card contact-inline">
+                <a href="mailto:sridevisrinivasan1206@gmail.com" class="contact-link">
+                    <i class="fas fa-envelope"></i>
+                    <span>Email</span>
+                </a>
+                <a href="tel:+1234567890" class="contact-link">
+                    <i class="fas fa-phone"></i>
+                    <span>Phone</span>
+                </a>
+                <a href="https://www.linkedin.com/in/sridevi-srinivasan-7860b7275?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="contact-link">
+                    <i class="fab fa-linkedin"></i>
+                    <span>LinkedIn</a>
+                <a href="https://github.com/srisridevi1206" class="contact-link">
+                    <i class="fab fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+
+                <i class="fas fa-location"></i>
+                    <span>Chennai,Tamilnadu</span>
+                
+            </div>
+        </div>
+    </section>
+
+    <footer class="cosmic-footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#" class="social-link">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fab fa-twitter"></i>
+                </a>
+            </div>
+            <p class="copyright">© 2024 Cosmic Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
+        </div>
+    </footer>
+</body>
+</html>
